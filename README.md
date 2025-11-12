@@ -29,4 +29,7 @@ Este projeto serve como um showcase técnico para front-end:
 - Framework ou biblioteca se usar React, Vue ou outro — atualizar aqui conforme usado.  
 -Ferramentas de build/empacotamento se houver (Webpack, Vite etc.).
 
-## 
+## 🧪 Prévia
+
+Você pode visualizar o projeto online através do GitHub Pages:  
+👉 [**Acessar a página**](https://landing-page-carros-gold.vercel.app/) 
